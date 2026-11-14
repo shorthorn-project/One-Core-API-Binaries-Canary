@@ -2896,7 +2896,7 @@
     advapi32.dll,wrappers\advapi32_wrapper.dll
     browseui.dll,wrappers\browseui.dll
     cfgmgr32.dll,wrappers\cfgmgr32.dll
-    comdlg32.dll,wrappers\comdlg32.dll
+    comdlg32.dll,wrappers\comdlg32_wrapper.dll
     d2d1.dll,wrappers\d2d1_wrapper.dll
     d3d9.dll,wrappers\d3d9_wrapper.dll
     dnsapi.dll,wrappers\dnsapi_wrapper.dll

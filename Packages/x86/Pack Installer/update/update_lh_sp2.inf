@@ -179,7 +179,7 @@
     ; advapi32.dll,wrappers\advapi32_wrapper.dll
     ; browseui.dll,wrappers\browseui.dll
     ; cfgmgr32.dll,wrappers\cfgmgr32.dll
-    ; comdlg32.dll,wrappers\comdlg32.dll
+    ; comdlg32.dll,wrappers\comdlg32_wrapper.dll
     ; gdi32.dll,wrappers\gdi32.dll
     ; msvcrt.dll,base\msvcrt.dll
     ; pdh.dll,wrappers\pdh.dll

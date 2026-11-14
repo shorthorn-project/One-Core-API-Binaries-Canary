@@ -6920,7 +6920,7 @@
     advapi32.dll,wrappers\amd64\advapi32_wrapper.dll
     browseui.dll,wrappers\amd64\browseui.dll
     cfgmgr32.dll,wrappers\amd64\cfgmgr32.dll	
-    comdlg32.dll,wrappers\amd64\comdlg32.dll
+    comdlg32.dll,wrappers\amd64\comdlg32_wrapper.dll
     d2d1.dll,wrappers\amd64\d2d1_wrapper.dll
     ;dnsapi.dll,wrappers\amd64\dnsapi_wrapper.dll
     dwrite.dll,wrappers\amd64\dwrite_wrapper.dll	
@@ -6932,7 +6932,7 @@
     pdh.dll,wrappers\amd64\pdh_wrapper.dll
     powrprof.dll,wrappers\amd64\powrprof_wrapper.dll
     psapi.dll,wrappers\amd64\psapi.dll
-    rpcrt4.dll,wrappers\amd64\rpcrt4.dll	
+    rpcrt4.dll,wrappers\amd64\rpcrt4_wrapper.dll	
     secur32.dll,wrappers\amd64\secur32_wrapper.dll
     setupapi.dll,wrappers\amd64\setupapi_wrapper.dll
     shell32.dll,wrappers\amd64\shell32_wrapper.dll
@@ -6949,7 +6949,7 @@
     advapi32.dll,wrappers\i386\wadvapi32_wrapper.dll
     browseui.dll,wrappers\i386\wbrowseui.dll
     cfgmgr32.dll,wrappers\i386\wcfgmgr32.dll
-    comdlg32.dll,wrappers\i386\wcomdlg32.dll	
+    comdlg32.dll,wrappers\i386\wcomdlg32_wrapper.dll	
     d2d1.dll,wrappers\i386\wd2d1_wrapper.dll	
     ;dnsapi.dll,wrappers\i386\wdnsapi_wrapper.dll
     dwrite.dll,wrappers\i386\wdwrite_wrapper.dll	
@@ -6961,7 +6961,7 @@
     pdh.dll,wrappers\i386\wpdh_wrapper.dll
     powrprof.dll,wrappers\i386\wpowrprof_wrapper.dll
     psapi.dll,wrappers\i386\wpsapi.dll
-    rpcrt4.dll,wrappers\i386\wrpcrt4.dll
+    rpcrt4.dll,wrappers\i386\wrpcrt4_wrapper.dll
     secur32.dll,wrappers\i386\wsecur32_wrapper.dll	
     setupapi.dll,wrappers\i386\wsetupapi_wrapper.dll
     shell32.dll,wrappers\i386\wshell32_wrapper.dll

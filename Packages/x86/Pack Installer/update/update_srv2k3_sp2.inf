@@ -76,9 +76,9 @@
     MIN_MINOR_VERSION         = "2"
     BUILD_NUMBER              = "3790"	
     MAX_BUILD_NUMBER          = "3790"
-    RELEASE_TYPE              = "original"
+    RELEASE_TYPE              = "custom"
     RELEASE_TYPE_WIN32SS      = "custom"
-    RELEASE_TYPE_SPECIAL      = "original"
+    RELEASE_TYPE_SPECIAL      = "custom"
     ShortCutName              = "NNN4NT5"	
     ShortCutWctName           = "Windows Compatibility Tool"	
     ShortCutDir               = "Accessories\System Tools"
@@ -2895,7 +2895,7 @@
     advapi32.dll,wrappers\advapi32_wrapper.dll
     browseui.dll,wrappers\browseui.dll
     cfgmgr32.dll,wrappers\cfgmgr32.dll
-    comdlg32.dll,wrappers\comdlg32.dll
+    comdlg32.dll,wrappers\comdlg32_wrapper.dll
     d2d1.dll,wrappers\d2d1_wrapper.dll
     d3d9.dll,wrappers\d3d9_wrapper.dll
     dnsapi.dll,wrappers\dnsapi_wrapper.dll
