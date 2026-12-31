@@ -6889,7 +6889,7 @@
     msisip.dll,osfiles\%NT_FAMILY%\COMMON\MSI\i386\%NT_FAMILY%wmsisip.dll	
 
 [Extensions.System32.Files]
-    bcryptext.dll,extensions\amd64\bcryptext.dll
+    ;bcryptext.dll,extensions\amd64\bcryptext.dll
     comctlext.dll,extensions\amd64\comctlext.dll	
     cryptex.dll,extensions\amd64\cryptex.dll
     d3d11ext.dll,extensions\amd64\d3d11ext.dll
@@ -6903,7 +6903,7 @@
     winhttpext.dll,extensions\amd64\winhttpext.dll	
 
 [Extensions.SysWow64.Files]
-    bcryptext.dll,extensions\i386\wbcryptext.dll
+    ;bcryptext.dll,extensions\i386\wbcryptext.dll
     comctlext.dll,extensions\i386\wcomctlext.dll	
     cryptex.dll,extensions\i386\wcryptex.dll
     d3d11ext.dll,extensions\i386\wd3d11ext.dll
@@ -6918,6 +6918,7 @@
 	
 [Wrappers.System32.Files]
     advapi32.dll,wrappers\amd64\advapi32_wrapper.dll
+    bcrypt.dll,wrappers\amd64\bcrypt_wrapper.dll
     browseui.dll,wrappers\amd64\browseui.dll
     cfgmgr32.dll,wrappers\amd64\cfgmgr32.dll	
     comdlg32.dll,wrappers\amd64\comdlg32_wrapper.dll
@@ -6948,6 +6949,7 @@
 [Wrappers.SysWow64.Files]
     advapi32.dll,wrappers\i386\wadvapi32_wrapper.dll
     browseui.dll,wrappers\i386\wbrowseui.dll
+    bcrypt.dll,wrappers\i386\wbcrypt_wrapper.dll
     cfgmgr32.dll,wrappers\i386\wcfgmgr32.dll
     comdlg32.dll,wrappers\i386\wcomdlg32_wrapper.dll	
     d2d1.dll,wrappers\i386\wd2d1_wrapper.dll	
@@ -6976,7 +6978,7 @@
 	
 [Base.System32.Files]
     atl.dll,base\amd64\atl.dll	
-    bcrypt.dll,base\amd64\bcrypt.dll
+    bcryptbase.dll,base\amd64\bcryptbase.dll
     bcryptprimitives.dll,base\amd64\bcryptprimitives.dll
     combase.dll,base\amd64\combase.dll
     credui.dll,base\amd64\credui.dll	
@@ -7021,7 +7023,7 @@
 [Base.SysWOW64.Files]
     atl.dll,base\i386\watl.dll
     authroots.sst,base\i386\wauthroots.sst	
-    bcrypt.dll,base\i386\wbcrypt.dll
+    bcryptbase.dll,base\i386\wbcryptbase.dll
     bcryptprimitives.dll,base\i386\wbcryptprimitives.dll
     certupdate.exe,base\i386\wcertupdate.exe
     combase.dll,base\i386\wcombase.dll
