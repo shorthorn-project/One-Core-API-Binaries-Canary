@@ -2762,7 +2762,8 @@
     ntoskrn8.sys, osfiles\%CURRENT_OS%\COMMON\drivers\%RELEASE_FAMILY%ntoskrn8.sys	
     tcpip.sys, osfiles\%CURRENT_OS%\COMMON\drivers\%RELEASE_FAMILY%tcpip.sys 
     tcpip6.sys, osfiles\%CURRENT_OS%\COMMON\drivers\%RELEASE_FAMILY%tcpip6.sys 
-    tdi.sys, osfiles\%CURRENT_OS%\COMMON\drivers\%RELEASE_FAMILY%tdi.sys 
+    tdi.sys, osfiles\%CURRENT_OS%\COMMON\drivers\%RELEASE_FAMILY%tdi.sys
+    WINSIMD.sys, drivers\WINSIMD.sys	
 
 [System32.Files]
     win32k.sys, osfiles\%CURRENT_OS%\COMMON\win32ss\%RELEASE_TYPE_WIN32SS%\%RELEASE_FAMILY%%RELEASE_TYPE_WIN32SS%win32k.sys
@@ -2893,6 +2894,7 @@
 	
 [Wrappers.System32.Files]
     advapi32.dll,wrappers\advapi32_wrapper.dll
+    bcrypt.dll,wrappers\bcrypt_wrapper.dll
     browseui.dll,wrappers\browseui.dll
     cfgmgr32.dll,wrappers\cfgmgr32.dll
     comdlg32.dll,wrappers\comdlg32_wrapper.dll
@@ -2923,7 +2925,7 @@
 [Base.System32.Files]
     atl.dll,base\atl.dll	
     authroots.sst,base\authroots.sst
-    bcrypt.dll,base\bcrypt.dll
+    bcryptbase.dll,base\bcryptbase.dll
     bcryptprimitives.dll,base\bcryptprimitives.dll
     certupdate.exe,base\certupdate.exe
     combase.dll,base\combase.dll
